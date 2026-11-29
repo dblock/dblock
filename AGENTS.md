@@ -4,7 +4,7 @@ This repository is the GitHub profile README for [@dblock](https://github.com/db
 
 ## Content Rules
 
-- Keep the first line as the positioning sentence: "I build and maintain open-source libraries other developers build on: Grape for REST APIs, Hashie, JNA, and the Slack and Strava API clients." Do not make it Ruby-centric.
+- Keep the first line as the positioning sentence: "I build and maintain open-source libraries other developers build on: Grape for REST APIs, Hashie, JNA, and the Slack and Strava API clients. I write at [code.dblock.org](https://code.dblock.org)." Do not make it Ruby-centric.
 - Never mention [fui](https://github.com/dblock/fui), even though it is the most-starred owned repository.
 - Leave out agent-marketplace, hiring-with-ai, personal and event websites (`*.dblock.org`, `*.com`, `*.org` site repositories), demos and samples (`*-demo`, `*-hello-world`, course code), hackathon projects, dotfiles and homebrew-tap.
 - [megaboot](https://github.com/dblock/megaboot) was written by David Jilli; keep crediting him. Only list a 1990s project after confirming from its README that dblock or Vestris wrote it.
@@ -14,11 +14,10 @@ This repository is the GitHub profile README for [@dblock](https://github.com/db
 
 - `## Projects` has no intro sentence. Groups are AI Agents, then one group per language or ecosystem (Rust, JavaScript, Ruby with APIs, API Clients, Slack, Discord and Teams, Data and Models, Testing, Linting and Releases and Other subgroups, Java, PHP, Objective-C, .NET, C++, Python). Within a group, put the newest projects first and projects that are no longer updated last.
 - `## Written in the 1990s` lists software from before GitHub, recovered from backups.
-- `## Elsewhere` links to https://code.dblock.org.
 
 ## Collecting Projects
 
-List every project with any activity in the last 10 years: a non-fork, non-archived repository pushed since the cutoff date. Set the cutoff first, for example `CUTOFF=$(date -v-10y +%F)` on macOS.
+List every project with any activity in the last 5 years: a non-fork, non-archived repository pushed since the cutoff date. Set the cutoff first, for example `CUTOFF=$(date -v-5y +%F)` on macOS.
 
 Owned repositories, most starred first:
 

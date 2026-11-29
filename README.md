@@ -1,4 +1,4 @@
-I build and maintain open-source libraries other developers build on: Grape for REST APIs, Hashie, JNA, and the Slack and Strava API clients.
+I build and maintain open-source libraries other developers build on: Grape for REST APIs, Hashie, JNA, and the Slack and Strava API clients. I write at [code.dblock.org](https://code.dblock.org).
 
 ## Projects
 
@@ -47,7 +47,6 @@ I build and maintain open-source libraries other developers build on: Grape for 
 - [opensearch-ruby](https://github.com/opensearch-project/opensearch-ruby) (117 stars, 146 contributors) - the OpenSearch client, with [opensearch-ruby-aws-sigv4](https://github.com/opensearch-project/opensearch-ruby-aws-sigv4).
 - [tax_cloud](https://github.com/txcrb/tax_cloud) (71 stars, 15 contributors) - calculate sales tax using TaxCloud.
 - [iex-ruby-client](https://github.com/dblock/iex-ruby-client) (115 stars, 19 contributors) - a client for the IEX Finance API. _(last updated 2023)_
-- [strava-ruby-cli](https://github.com/dblock/strava-ruby-cli) - a Strava command-line client. _(last updated 2020)_
 
 #### Slack, Discord and Teams
 
@@ -67,7 +66,6 @@ I build and maintain open-source libraries other developers build on: Grape for 
 - [mongoid-history](https://github.com/mongoid/mongoid-history) (391 stars, 40 contributors), [mongoid-slug](https://github.com/mongoid/mongoid-slug) (485 stars, 46 contributors), [mongoid_search](https://github.com/mongoid/mongoid_search) (315 stars, 31 contributors), [mongoid_fulltext](https://github.com/mongoid/mongoid_fulltext) (149 stars, 17 contributors), [mongoid_orderable](https://github.com/mongoid/mongoid_orderable) (102 stars, 18 contributors), [mongoid-locker](https://github.com/mongoid/mongoid-locker) (78 stars, 11 contributors), [mongoid-grid_fs](https://github.com/mongoid/mongoid-grid_fs) (78 stars, 17 contributors), [mongoid-cached-json](https://github.com/mongoid/mongoid-cached-json) (72 stars, 6 contributors), [mongoid-scroll](https://github.com/mongoid/mongoid-scroll) (60 stars, 8 contributors), [mongoid-tag-collectible](https://github.com/mongoid/mongoid-tag-collectible), [mongoid-shell](https://github.com/mongoid/mongoid-shell), [mongoid-observers](https://github.com/mongoid/mongoid-observers), [mongoid-compatibility](https://github.com/mongoid/mongoid-compatibility), [mongo_session_store](https://github.com/mongoid/mongo_session_store) (54 stars, 17 contributors) and [delayed_job_shallow_mongoid](https://github.com/mongoid/delayed_job_shallow_mongoid) - auditing, slugs, search, ordering, locking, GridFS, caching, scrolling, tags, sessions and jobs for MongoDB models.
 - [canonical-emails](https://github.com/dblock/canonical-emails) (24 stars, 1 contributor) and [actionmailer-text](https://github.com/dblock/actionmailer-text) - canonical e-mail addresses and automatic text/plain parts in HTML e-mail.
 - [tcx](https://github.com/dblock/tcx) - read and write Garmin Training Center XML (TCX) files. _(last updated 2025)_
-- [ruby-overload](https://github.com/dblock/ruby-overload) and [with-version](https://github.com/dblock/with-version) - overload Ruby methods at runtime, and syntax sugar for version checks. _(last updated 2020)_
 
 #### Testing, Linting and Releases
 
@@ -86,8 +84,6 @@ I build and maintain open-source libraries other developers build on: Grape for 
 
 - [posebook](https://github.com/dblock/posebook) - registration, scheduling and reminders for figure drawing venues.
 - [fue](https://github.com/dblock/fue) - find e-mail addresses of GitHub users.
-- [faf](https://github.com/dblock/faf) - find active GitHub forks. _(last updated 2019)_
-- [dzt](https://github.com/dblock/dzt) (56 stars, 4 contributors) - slice deep-zoom images. _(last updated 2020)_
 
 ### Java
 
@@ -104,8 +100,6 @@ I build and maintain open-source libraries other developers build on: Grape for 
 ### Objective-C
 
 - [ios-snapshot-test-case-expecta](https://github.com/dblock/ios-snapshot-test-case-expecta) (92 stars, 14 contributors) - Expecta matchers for iOS snapshot tests.
-- [ARTiledImageView](https://github.com/dblock/ARTiledImageView) (233 stars, 5 contributors) - display, pan and deep zoom tiled images on iOS. _(last updated 2018)_
-- [TSMiniWebBrowser](https://github.com/dblock/TSMiniWebBrowser) (54 stars, 5 contributors) - an in-app web browser control for iOS. _(last updated 2016)_
 
 ### .NET
 
@@ -115,7 +109,6 @@ I build and maintain open-source libraries other developers build on: Grape for 
 ### C++
 
 - [dotNetInstaller](https://github.com/dotnetinstaller/dotnetinstaller) (206 stars, 12 contributors) - a general-purpose setup bootstrapper for Windows.
-- [msiext](https://github.com/dblock/msiext) (83 stars, 9 contributors) - community MSI extensions for Windows Installer. _(last updated 2021)_
 
 ### Python
 
@@ -128,13 +121,8 @@ Software I wrote before GitHub existed, recovered from backups, preserved and ru
 - [elpds](https://github.com/dblock/elpds) - ELPDS, a 1995 DOS hard-drive inspection utility in C++ and inline assembly.
 - [autoconf](https://github.com/dblock/autoconf) - Autoconf, a DOS multi-boot configuration driver in assembly; [megaboot](https://github.com/dblock/megaboot) is its 1996 successor, written by David Jilli.
 - [ff95](https://github.com/dblock/ff95) - File & Folder 1.2, a 1996 Word document manager in Visual Basic 4.0, running on macOS.
-- [excalc](https://github.com/dblock/excalc) - Excalc, a 1996 Vestris expression calculator in Pascal.
 - [ucsLink.Fusion](https://github.com/dblock/ucsLink.Fusion) - Universal Copy System Link, a 1997 workstation configurator for the University of Geneva, in Pascal.
 - [ff98](https://github.com/dblock/ff98) - File & Folder 98, a Word document manager in Delphi 3.
 - [inet98](https://github.com/dblock/inet98) - the network help website for INET '98, the Internet Society's 1998 conference in Geneva.
 - [cplusplus-pdf-reader](https://github.com/dblock/cplusplus-pdf-reader) - a 1998 PDF-to-text converter for the Alkaline search engine, resurrected in modern C++.
 - [baseclasses2](https://github.com/dblock/baseclasses2) - the string library from baseclasses, my 1994-1999 C++ class library, modernized.
-
-## Elsewhere
-
-I write at [code.dblock.org](https://code.dblock.org).
