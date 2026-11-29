@@ -1,0 +1,140 @@
+I build and maintain open-source libraries other developers build on: Grape for REST APIs, Hashie, JNA, and the Slack and Strava API clients.
+
+## Projects
+
+### AI Agents
+
+- [agent-baby-names](https://github.com/dblock/agent-baby-names) - names each new Claude Code and GitHub Copilot CLI session after the project it works on.
+- [excalc-rs](https://github.com/dblock/excalc-rs) - an expression calculator CLI and MCP server for AI coding agents.
+- [jekyll-md](https://github.com/dblock/jekyll-md) - publish a Markdown sibling of every Jekyll page for AI agents.
+- [hyperclient-mcp](https://github.com/dblock/hyperclient-mcp) - turn any hypermedia API into an MCP server.
+
+### Rust
+
+- [already-tested](https://github.com/dblock/already-tested) - skip duplicate CI runs with trusted, content-matched local test claims.
+- [dylint-spellcheck](https://github.com/dblock/dylint-spellcheck) - spellcheck Rust comments, loaded through Dylint.
+- [rust-crate-release](https://github.com/dblock/rust-crate-release) - composable release workflows for Rust crates.
+- [fue-rs](https://github.com/dblock/fue-rs) - find e-mail addresses of GitHub users and contributors.
+- [opensearch-rs](https://github.com/opensearch-project/opensearch-rs) (94 stars, 42 contributors) - the OpenSearch client for Rust.
+
+### JavaScript
+
+- [already-tested-js](https://github.com/dblock/already-tested-js) - skip duplicate CI tests using trusted claims in pull request descriptions.
+- [testlanes](https://github.com/dblock/testlanes) - runtime-balanced Vitest and Jest shards for GitHub Actions.
+- [npm-package-release](https://github.com/dblock/npm-package-release) - reusable release workflows for npm packages.
+- [oxlint-plugin-spellcheck](https://github.com/dblock/oxlint-plugin-spellcheck), [prettier-plugin-spellcheck](https://github.com/dblock/prettier-plugin-spellcheck), [markdownlint-rule-spellcheck](https://github.com/dblock/markdownlint-rule-spellcheck) and [eslint-plugin-prose-spellcheck](https://github.com/dblock/eslint-plugin-prose-spellcheck) - spellchecking for Oxlint, Prettier, markdownlint and ESLint.
+- [markdownlint-rule-single-line-paragraphs](https://github.com/dblock/markdownlint-rule-single-line-paragraphs), [eslint-plugin-markdown-preferences-paragraph](https://github.com/dblock/eslint-plugin-markdown-preferences-paragraph), [eslint-plugin-markdown-links-unlinked](https://github.com/dblock/eslint-plugin-markdown-links-unlinked) and [eslint-plugin-portable-paths](https://github.com/dblock/eslint-plugin-portable-paths) - Markdown paragraph, unlinked page and portable path rules.
+- [svet](https://github.com/dblock/svet) - a Git and filesystem linter.
+- [js-link-checker](https://github.com/dblock/js-link-checker) - an in-process link checker with per-host limits and rate-limit backoff.
+- [gmail-toggle](https://github.com/dblock/gmail-toggle) - a Chrome extension that shows or hides Gmail labels with unread messages.
+
+### Ruby
+
+#### APIs
+
+- [Grape](https://github.com/ruby-grape/grape) (10,009 stars, 375 contributors) - an opinionated framework for creating REST-like APIs.
+- [grape-entity](https://github.com/ruby-grape/grape-entity) (729 stars, 83 contributors) - an API-focused facade that sits on top of an object model.
+- [grape-swagger](https://github.com/ruby-grape/grape-swagger) (1,102 stars, 157 contributors) - OpenAPI documentation for Grape APIs, with [grape-swagger-entity](https://github.com/ruby-grape/grape-swagger-entity) (47 stars, 25 contributors), [grape-swagger-representable](https://github.com/ruby-grape/grape-swagger-representable) and [grape-swagger-rails](https://github.com/ruby-grape/grape-swagger-rails) (260 stars, 38 contributors).
+- [grape-active_model_serializers](https://github.com/ruby-grape/grape-active_model_serializers) (143 stars, 29 contributors), [grape-rabl](https://github.com/ruby-grape/grape-rabl) (135 stars, 13 contributors) and [grape-roar](https://github.com/ruby-grape/grape-roar) (59 stars, 7 contributors) - use Grape with other serializers.
+- [grape-on-rack](https://github.com/ruby-grape/grape-on-rack) (272 stars, 8 contributors), [grape-on-rails](https://github.com/ruby-grape/grape-on-rails) (175 stars, 6 contributors), [grape-on-goliath](https://github.com/ruby-grape/grape-on-goliath) (46 stars, 1 contributor), [grape-on-padrino](https://github.com/ruby-grape/grape-on-padrino) and [grape-with-roar](https://github.com/ruby-grape/grape-with-roar) - sample Grape APIs.
+- [grape-on-rack-v1-inside-v2](https://github.com/dblock/grape-on-rack-v1-inside-v2), [grape-with-roar-walkthrough](https://github.com/dblock/grape-with-roar-walkthrough) and [grape-garner-api-caching](https://github.com/dblock/grape-garner-api-caching) - Grape walkthroughs for versioning fallback, HAL with Roar, and API caching. _(last updated 2024)_
+
+#### API Clients
+
+- [slack-ruby-client](https://github.com/slack-ruby/slack-ruby-client) (1,259 stars, 78 contributors) - a client for the Slack Web and Events APIs, with a machine-readable [slack-api-ref](https://github.com/slack-ruby/slack-api-ref) (43 stars, 12 contributors).
+- [strava-ruby-client](https://github.com/dblock/strava-ruby-client) (113 stars, 14 contributors) - a complete client for the Strava API v3.
+- [open-weather-ruby-client](https://github.com/dblock/open-weather-ruby-client) (36 stars, 10 contributors) - a client for the OpenWeather API.
+- [opensearch-ruby](https://github.com/opensearch-project/opensearch-ruby) (117 stars, 146 contributors) - the OpenSearch client, with [opensearch-ruby-aws-sigv4](https://github.com/opensearch-project/opensearch-ruby-aws-sigv4).
+- [tax_cloud](https://github.com/txcrb/tax_cloud) (71 stars, 15 contributors) - calculate sales tax using TaxCloud.
+- [iex-ruby-client](https://github.com/dblock/iex-ruby-client) (115 stars, 19 contributors) - a client for the IEX Finance API. _(last updated 2023)_
+- [strava-ruby-cli](https://github.com/dblock/strava-ruby-cli) - a Strava command-line client. _(last updated 2020)_
+
+#### Slack, Discord and Teams
+
+- [teams-strava](https://github.com/dblock/teams-strava) - post Strava activities to Microsoft Teams.
+- [slack-ruby-bot-server](https://github.com/slack-ruby/slack-ruby-bot-server) (268 stars, 13 contributors) - run a complete Slack bot service across many teams, with [slack-ruby-bot-server-events](https://github.com/slack-ruby/slack-ruby-bot-server-events) (76 stars, 6 contributors) and [slack-ruby-bot-server-events-app-mentions](https://github.com/slack-ruby/slack-ruby-bot-server-events-app-mentions).
+- [slack-api-explorer](https://github.com/slack-ruby/slack-api-explorer) - explore the Slack Web API from Slack.
+- [slack-gamebot](https://github.com/dblock/slack-gamebot) (129 stars, 8 contributors) and [slack-gamebot2](https://github.com/dblock/slack-gamebot2) - leaderboards for ping pong, chess, pool and other games.
+- [slack-sup](https://github.com/dblock/slack-sup) (21 stars, 3 contributors) and [slack-sup2](https://github.com/dblock/slack-sup2) - fresh triads of team members to meet every week.
+- [slack-strava](https://github.com/dblock/slack-strava) (40 stars, 5 contributors) and [discord-strava](https://github.com/dblock/discord-strava) - post Strava activities to Slack and Discord.
+- [slack-shellbot](https://github.com/slack-ruby/slack-shellbot) (29 stars, 3 contributors), [slack-moji](https://github.com/dblock/slack-moji), [slack-arena](https://github.com/dblock/slack-arena) and [slack-invite](https://github.com/vestris/slack-invite) - a shell in every channel, more emoji, Are.na and invite automation.
+- [slack-google-bot](https://github.com/dblock/slack-google-bot) (27 stars, 3 contributors) - Google Custom Search in Slack. _(last updated 2024)_
+
+#### Data and Models
+
+- [Hashie](https://github.com/hashie/hashie) (3,035 stars, 132 contributors) - hashes that behave like objects.
+- [ruby-enum](https://github.com/dblock/ruby-enum) (188 stars, 11 contributors) - a handy way to define enums.
+- [mongoid-history](https://github.com/mongoid/mongoid-history) (391 stars, 40 contributors), [mongoid-slug](https://github.com/mongoid/mongoid-slug) (485 stars, 46 contributors), [mongoid_search](https://github.com/mongoid/mongoid_search) (315 stars, 31 contributors), [mongoid_fulltext](https://github.com/mongoid/mongoid_fulltext) (149 stars, 17 contributors), [mongoid_orderable](https://github.com/mongoid/mongoid_orderable) (102 stars, 18 contributors), [mongoid-locker](https://github.com/mongoid/mongoid-locker) (78 stars, 11 contributors), [mongoid-grid_fs](https://github.com/mongoid/mongoid-grid_fs) (78 stars, 17 contributors), [mongoid-cached-json](https://github.com/mongoid/mongoid-cached-json) (72 stars, 6 contributors), [mongoid-scroll](https://github.com/mongoid/mongoid-scroll) (60 stars, 8 contributors), [mongoid-tag-collectible](https://github.com/mongoid/mongoid-tag-collectible), [mongoid-shell](https://github.com/mongoid/mongoid-shell), [mongoid-observers](https://github.com/mongoid/mongoid-observers), [mongoid-compatibility](https://github.com/mongoid/mongoid-compatibility), [mongo_session_store](https://github.com/mongoid/mongo_session_store) (54 stars, 17 contributors) and [delayed_job_shallow_mongoid](https://github.com/mongoid/delayed_job_shallow_mongoid) - auditing, slugs, search, ordering, locking, GridFS, caching, scrolling, tags, sessions and jobs for MongoDB models.
+- [canonical-emails](https://github.com/dblock/canonical-emails) (24 stars, 1 contributor) and [actionmailer-text](https://github.com/dblock/actionmailer-text) - canonical e-mail addresses and automatic text/plain parts in HTML e-mail.
+- [tcx](https://github.com/dblock/tcx) - read and write Garmin Training Center XML (TCX) files. _(last updated 2025)_
+- [ruby-overload](https://github.com/dblock/ruby-overload) and [with-version](https://github.com/dblock/with-version) - overload Ruby methods at runtime, and syntax sugar for version checks. _(last updated 2020)_
+
+#### Testing, Linting and Releases
+
+- [rubocop-spellcheck](https://github.com/dblock/rubocop-spellcheck), [rubocop-prose](https://github.com/dblock/rubocop-prose) and [rubocop-exception_messages](https://github.com/dblock/rubocop-exception_messages) - spellchecking, prose checks and consistent exception messages for RuboCop.
+- [ruby-gem-release](https://github.com/dblock/ruby-gem-release) - a reusable release workflow for gems.
+- [parallel_tests-ci](https://github.com/dblock/parallel_tests-ci) - parallel_tests timing history in GitHub Actions.
+- [jekyll-ruby-link-checker](https://github.com/dblock/jekyll-ruby-link-checker) - check internal, anchor and external links during a Jekyll build.
+- [Danger](https://github.com/danger/danger) (5,697 stars, 218 contributors) - stop saying "you forgot to …" in code review, with [danger-changelog](https://github.com/dblock/danger-changelog) (30 stars, 8 contributors), [danger-toc](https://github.com/dblock/danger-toc) and [danger-pr-comment](https://github.com/danger/danger-pr-comment).
+- [rspec-rerun](https://github.com/dblock/rspec-rerun) (94 stars, 11 contributors) - re-run failed RSpec examples.
+- [guard-rack](https://github.com/dblock/guard-rack) (42 stars, 10 contributors) - restart Rack when files change.
+- [gem-licenses](https://github.com/dblock/gem-licenses) (67 stars, 8 contributors) - collect gem licenses.
+- [ruby-link-checker](https://github.com/dblock/ruby-link-checker) - a fast link checker.
+- [mongoid-rspec](https://github.com/mongoid/mongoid-rspec) (493 stars, 59 contributors) - RSpec matchers and macros for Mongoid.
+
+#### Other
+
+- [posebook](https://github.com/dblock/posebook) - registration, scheduling and reminders for figure drawing venues.
+- [fue](https://github.com/dblock/fue) - find e-mail addresses of GitHub users.
+- [faf](https://github.com/dblock/faf) - find active GitHub forks. _(last updated 2019)_
+- [dzt](https://github.com/dblock/dzt) (56 stars, 4 contributors) - slice deep-zoom images. _(last updated 2020)_
+
+### Java
+
+- [JNA](https://github.com/java-native-access/jna) (8,946 stars, 173 contributors) - call native libraries from Java without writing JNI.
+- [Waffle](https://github.com/Waffle/waffle) (509 stars, 56 contributors) - drop-in Windows single sign-on for Java web servers.
+- [log4jna](https://github.com/dblock/log4jna) (28 stars, 10 contributors) - native appenders for log4j.
+- [AnsiColor for Jenkins](https://github.com/jenkinsci/ansicolor-plugin) (253 stars, 35 contributors) - ANSI colors in Jenkins console output.
+- [OSHI](https://github.com/oshi/oshi) (5,280 stars, 211 contributors) - native operating system and hardware information for Java.
+
+### PHP
+
+- [opensearch-php](https://github.com/opensearch-project/opensearch-php) (160 stars, 167 contributors) - the OpenSearch client for PHP.
+
+### Objective-C
+
+- [ios-snapshot-test-case-expecta](https://github.com/dblock/ios-snapshot-test-case-expecta) (92 stars, 14 contributors) - Expecta matchers for iOS snapshot tests.
+- [ARTiledImageView](https://github.com/dblock/ARTiledImageView) (233 stars, 5 contributors) - display, pan and deep zoom tiled images on iOS. _(last updated 2018)_
+- [TSMiniWebBrowser](https://github.com/dblock/TSMiniWebBrowser) (54 stars, 5 contributors) - an in-app web browser control for iOS. _(last updated 2016)_
+
+### .NET
+
+- [opensearch-net](https://github.com/opensearch-project/opensearch-net) (138 stars, 195 contributors) - the OpenSearch client for .NET.
+- [vmwaretasks](https://github.com/dblock/vmwaretasks) (58 stars, 5 contributors) - a C# VixCOM wrapper library and tools for VMware. _(last updated 2022)_
+
+### C++
+
+- [dotNetInstaller](https://github.com/dotnetinstaller/dotnetinstaller) (206 stars, 12 contributors) - a general-purpose setup bootstrapper for Windows.
+- [msiext](https://github.com/dblock/msiext) (83 stars, 9 contributors) - community MSI extensions for Windows Installer. _(last updated 2021)_
+
+### Python
+
+- [artsy-download-script](https://github.com/dblock/artsy-download-script) - download full-size images from artsy.com. _(last updated 2023)_
+
+## Written in the 1990s
+
+Software I wrote before GitHub existed, recovered from backups, preserved and running again.
+
+- [elpds](https://github.com/dblock/elpds) - ELPDS, a 1995 DOS hard-drive inspection utility in C++ and inline assembly.
+- [autoconf](https://github.com/dblock/autoconf) - Autoconf, a DOS multi-boot configuration driver in assembly; [megaboot](https://github.com/dblock/megaboot) is its 1996 successor, written by David Jilli.
+- [ff95](https://github.com/dblock/ff95) - File & Folder 1.2, a 1996 Word document manager in Visual Basic 4.0, running on macOS.
+- [excalc](https://github.com/dblock/excalc) - Excalc, a 1996 Vestris expression calculator in Pascal.
+- [ucsLink.Fusion](https://github.com/dblock/ucsLink.Fusion) - Universal Copy System Link, a 1997 workstation configurator for the University of Geneva, in Pascal.
+- [ff98](https://github.com/dblock/ff98) - File & Folder 98, a Word document manager in Delphi 3.
+- [inet98](https://github.com/dblock/inet98) - the network help website for INET '98, the Internet Society's 1998 conference in Geneva.
+- [cplusplus-pdf-reader](https://github.com/dblock/cplusplus-pdf-reader) - a 1998 PDF-to-text converter for the Alkaline search engine, resurrected in modern C++.
+- [baseclasses2](https://github.com/dblock/baseclasses2) - the string library from baseclasses, my 1994-1999 C++ class library, modernized.
+
+## Elsewhere
+
+I write at [code.dblock.org](https://code.dblock.org).
