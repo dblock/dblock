@@ -1,6 +1,6 @@
 I build and maintain open-source libraries other developers build on: Grape for REST APIs, Hashie, JNA, and the Slack and Strava API clients. I write at [code.dblock.org](https://code.dblock.org).
 
-<a href="https://code.dblock.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="5,865 contributions in the last year, 49,242 stars." src="assets/banner-light.svg"></picture></a>
+<a href="https://code.dblock.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="5,879 contributions in the last year, 49,242 stars." src="assets/banner-light.svg"></picture></a>
 
 ## Projects
 
