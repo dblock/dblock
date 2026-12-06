@@ -196,6 +196,21 @@ def main():
             json.dump(cache, f, indent=1, sort_keys=True)
             f.write("\n")
 
+    cutoff = years_ago(ACTIVE_YEARS)
+
+    def qualifies(key):
+        meta = info[key]["meta"]
+        if meta["fork"]:
+            return False, "fork"
+        if (meta["pushed"] < cutoff or meta["archived"]) and meta["stars"] <= OLD_STARS:
+            return False, "inactive, %d stars" % meta["stars"]
+        if key in owned:
+            return True, "owned"
+        rank = (info[key].get("contributors") or {}).get("rank")
+        commits = totals.get(key, 0)
+        why = "rank %s, %d commits" % (rank or "100+", commits)
+        return (rank or 999) <= TOP_RANK or commits >= MANY_COMMITS, why
+
     try:
         owned = {n.lower(): n for n in gh.owned()}
         totals = {}
@@ -214,24 +229,14 @@ def main():
         info = {key: gh.repo(name) for key, name in sorted(names.items())}
         for key in owned:
             info.setdefault(key, cache["repos"][key])
+        if not args.offline:
+            # Cache contributors of the projects about to be reported, so an offline rerun works once they are listed.
+            for key in sorted(owned):
+                if key not in listed and key not in exclude and qualifies(key)[0]:
+                    info[key] = gh.repo(owned[key])
     finally:
         if not args.offline:
             save()
-
-    cutoff = years_ago(ACTIVE_YEARS)
-
-    def qualifies(key):
-        meta = info[key]["meta"]
-        if meta["fork"]:
-            return False, "fork"
-        if (meta["pushed"] < cutoff or meta["archived"]) and meta["stars"] <= OLD_STARS:
-            return False, "inactive, %d stars" % meta["stars"]
-        if key in owned:
-            return True, "owned"
-        rank = (info[key].get("contributors") or {}).get("rank")
-        commits = totals.get(key, 0)
-        why = "rank %s, %d commits" % (rank or "100+", commits)
-        return (rank or 999) <= TOP_RANK or commits >= MANY_COMMITS, why
 
     missing = [(k, why) for k in sorted(set(owned) | external) if k not in listed and k not in exclude for ok, why in [qualifies(k)] if ok]
     extra = [(k, why) for k in listed if k not in include for ok, why in [qualifies(k)] if not ok]
