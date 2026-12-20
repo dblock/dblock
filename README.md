@@ -162,3 +162,5 @@ Software I wrote before GitHub existed, recovered from backups, preserved and ru
 - [inet98](https://github.com/dblock/inet98) - the network help website for INET '98, the Internet Society's 1998 conference in Geneva.
 - [cplusplus-pdf-reader](https://github.com/dblock/cplusplus-pdf-reader) - a 1998 PDF-to-text converter for the Alkaline search engine, resurrected in modern C++.
 - [baseclasses2](https://github.com/dblock/baseclasses2) - the string library from baseclasses, my 1994-1999 C++ class library, modernized.
+
+This page is refreshed every Sunday by a script and Claude Code; [how it works](DESIGN.md).

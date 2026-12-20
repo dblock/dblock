@@ -17,6 +17,8 @@ This repository is the GitHub profile README for [@dblock](https://github.com/db
 
 ## Updating the Project List
 
+A weekly unattended run does this, as [DESIGN.md](DESIGN.md) describes; the steps below are the same ones to follow by hand.
+
 Run the tool, which needs an authenticated `gh`:
 
 ```bash
