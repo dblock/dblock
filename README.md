@@ -1,6 +1,6 @@
 I build and maintain open-source libraries other developers build on: Grape for REST APIs, Hashie, JNA, and the Slack and Strava API clients. I write at [code.dblock.org](https://code.dblock.org).
 
-<a href="https://code.dblock.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="6,964 contributions in the last year, 49,270 stars." src="assets/banner-light.svg"></picture></a>
+<a href="https://code.dblock.org"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="7,978 contributions in the last year, 49,275 stars." src="assets/banner-light.svg"></picture></a>
 
 ## Projects
 
@@ -13,14 +13,16 @@ I build and maintain open-source libraries other developers build on: Grape for 
 
 ### Rust
 
+- [Azure Double](https://github.com/azure/double) - local test doubles for Azure, so real tests can run against a fake cloud.
 - [already-tested](https://github.com/dblock/already-tested) (21 stars, 2 contributors) - skip duplicate CI runs with trusted, content-matched local test claims.
 - [dylint-spellcheck](https://github.com/dblock/dylint-spellcheck) - spellcheck Rust comments, loaded through Dylint.
 - [rust-crate-release](https://github.com/dblock/rust-crate-release) - composable release workflows for Rust crates.
 - [fue-rs](https://github.com/dblock/fue-rs) - find e-mail addresses of GitHub users and contributors.
-- [opensearch-rs](https://github.com/opensearch-project/opensearch-rs) (95 stars, 42 contributors) - the OpenSearch client for Rust.
+- [opensearch-rs](https://github.com/opensearch-project/opensearch-rs) (96 stars, 42 contributors) - the OpenSearch client for Rust.
 
 ### JavaScript
 
+- [actions-tunnel](https://github.com/dblock/actions-tunnel) - securely share TCP services between the jobs of one GitHub Actions workflow run.
 - [ado-request-review](https://github.com/dblock/ado-request-review) - an Azure DevOps extension that adds a Reviewers tab to pull requests for requesting a review from a specific reviewer.
 - [frontrun-js](https://github.com/dblock/frontrun-js) - run the Vitest, Jest and Mocha tests most likely to fail first, based on the code you changed and the tests that failed last time.
 - [bored-ci](https://github.com/dblock/bored-ci) - distribute tests across GitHub Actions jobs from a shared queue, with no service to run outside the workflow.
@@ -32,7 +34,7 @@ I build and maintain open-source libraries other developers build on: Grape for 
 - [svet](https://github.com/dblock/svet) - a Git and filesystem linter.
 - [js-link-checker](https://github.com/dblock/js-link-checker) - an in-process link checker with per-host limits and rate-limit backoff.
 - [gmail-toggle](https://github.com/dblock/gmail-toggle) - a Chrome extension that shows or hides Gmail labels with unread messages.
-- [opensearch-js](https://github.com/opensearch-project/opensearch-js) (237 stars, 164 contributors) and [opensearch-api-specification](https://github.com/opensearch-project/opensearch-api-specification) (69 stars, 113 contributors) - the OpenSearch client for Node.js and the OpenSearch API specification.
+- [opensearch-js](https://github.com/opensearch-project/opensearch-js) (237 stars, 164 contributors) and [opensearch-api-specification](https://github.com/opensearch-project/opensearch-api-specification) (69 stars, 119 contributors) - the OpenSearch client for Node.js and the OpenSearch API specification.
 - [alexa-app](https://github.com/alexa-js/alexa-app) (1,029 stars, 42 contributors) - a framework for Alexa apps in Node.js, with [alexa-app-server](https://github.com/alexa-js/alexa-app-server) (405 stars, 12 contributors). _(last updated 2023)_
 - [elderfield](https://github.com/artsy/elderfield) (33 stars, 2 contributors) - the Artsy Alexa skill. _(archived, last updated 2017)_
 - [slack-pongbot](https://github.com/andrewvy/slack-pongbot) (75 stars, 7 contributors) - a Slack bot for ping pong tracking. _(last updated 2016)_
@@ -41,9 +43,9 @@ I build and maintain open-source libraries other developers build on: Grape for 
 
 #### APIs
 
-- [Grape](https://github.com/ruby-grape/grape) (10,006 stars, 375 contributors) - an opinionated framework for creating REST-like APIs.
-- [grape-entity](https://github.com/ruby-grape/grape-entity) (728 stars, 83 contributors) - an API-focused facade that sits on top of an object model.
-- [grape-swagger](https://github.com/ruby-grape/grape-swagger) (1,101 stars, 158 contributors) - OpenAPI documentation for Grape APIs, with [grape-swagger-entity](https://github.com/ruby-grape/grape-swagger-entity) (47 stars, 25 contributors), [grape-swagger-representable](https://github.com/ruby-grape/grape-swagger-representable) and [grape-swagger-rails](https://github.com/ruby-grape/grape-swagger-rails) (260 stars, 38 contributors).
+- [Grape](https://github.com/ruby-grape/grape) (10,003 stars, 376 contributors) - an opinionated framework for creating REST-like APIs.
+- [grape-entity](https://github.com/ruby-grape/grape-entity) (728 stars, 85 contributors) - an API-focused facade that sits on top of an object model.
+- [grape-swagger](https://github.com/ruby-grape/grape-swagger) (1,102 stars, 159 contributors) - OpenAPI documentation for Grape APIs, with [grape-swagger-entity](https://github.com/ruby-grape/grape-swagger-entity) (47 stars, 26 contributors), [grape-swagger-representable](https://github.com/ruby-grape/grape-swagger-representable) and [grape-swagger-rails](https://github.com/ruby-grape/grape-swagger-rails) (260 stars, 38 contributors).
 - [grape-active_model_serializers](https://github.com/ruby-grape/grape-active_model_serializers) (143 stars, 29 contributors), [grape-rabl](https://github.com/ruby-grape/grape-rabl) (135 stars, 13 contributors) and [grape-roar](https://github.com/ruby-grape/grape-roar) (59 stars, 7 contributors) - use Grape with other serializers.
 - [grape-on-rack](https://github.com/ruby-grape/grape-on-rack) (272 stars, 8 contributors), [grape-on-rails](https://github.com/ruby-grape/grape-on-rails) (175 stars, 6 contributors), [grape-on-goliath](https://github.com/ruby-grape/grape-on-goliath) (46 stars, 1 contributor), [grape-on-padrino](https://github.com/ruby-grape/grape-on-padrino) and [grape-with-roar](https://github.com/ruby-grape/grape-with-roar) - sample Grape APIs.
 - [rack-server-pages](https://github.com/migrs/rack-server-pages) (158 stars, 3 contributors) - serve dynamic pages with Rack.
@@ -60,7 +62,7 @@ I build and maintain open-source libraries other developers build on: Grape for 
 - [graphlient](https://github.com/ashkan18/graphlient) (253 stars, 22 contributors) - a GraphQL client.
 - [arena-rb](https://github.com/aredotna/arena-rb) - a client for the Are.na API.
 - [tax_cloud](https://github.com/txcrb/tax_cloud) (71 stars, 15 contributors) - calculate sales tax using TaxCloud.
-- [iex-ruby-client](https://github.com/dblock/iex-ruby-client) (115 stars, 19 contributors) - a client for the IEX Finance API. _(last updated 2023)_
+- [iex-ruby-client](https://github.com/dblock/iex-ruby-client) (114 stars, 19 contributors) - a client for the IEX Finance API. _(last updated 2023)_
 
 #### Slack, Discord and Teams
 
@@ -77,7 +79,7 @@ I build and maintain open-source libraries other developers build on: Grape for 
 
 #### Data and Models
 
-- [Hashie](https://github.com/hashie/hashie) (3,036 stars, 134 contributors) - hashes that behave like objects, with [hashie-forbidden_attributes](https://github.com/Maxim-Filimonov/hashie-forbidden_attributes) (47 stars, 5 contributors).
+- [Hashie](https://github.com/hashie/hashie) (3,037 stars, 137 contributors) - hashes that behave like objects, with [hashie-forbidden_attributes](https://github.com/Maxim-Filimonov/hashie-forbidden_attributes) (47 stars, 5 contributors).
 - [ruby-enum](https://github.com/dblock/ruby-enum) (188 stars, 11 contributors) - a handy way to define enums.
 - [estella](https://github.com/artsy/estella) - make Ruby objects searchable with Elasticsearch.
 - [mongoid-history](https://github.com/mongoid/mongoid-history) (391 stars, 40 contributors), [mongoid-slug](https://github.com/mongoid/mongoid-slug) (485 stars, 46 contributors), [mongoid_search](https://github.com/mongoid/mongoid_search) (315 stars, 31 contributors), [mongoid_fulltext](https://github.com/mongoid/mongoid_fulltext) (149 stars, 17 contributors), [mongoid_orderable](https://github.com/mongoid/mongoid_orderable) (102 stars, 18 contributors), [mongoid-locker](https://github.com/mongoid/mongoid-locker) (78 stars, 11 contributors), [mongoid-grid_fs](https://github.com/mongoid/mongoid-grid_fs) (78 stars, 17 contributors), [mongoid-cached-json](https://github.com/mongoid/mongoid-cached-json) (72 stars, 6 contributors), [mongoid-scroll](https://github.com/mongoid/mongoid-scroll) (60 stars, 8 contributors), [mongoid-tag-collectible](https://github.com/mongoid/mongoid-tag-collectible), [mongoid-shell](https://github.com/mongoid/mongoid-shell), [mongoid-observers](https://github.com/mongoid/mongoid-observers), [mongoid-compatibility](https://github.com/mongoid/mongoid-compatibility), [mongo_session_store](https://github.com/mongoid/mongo_session_store) (54 stars, 17 contributors) and [delayed_job_shallow_mongoid](https://github.com/mongoid/delayed_job_shallow_mongoid) - auditing, slugs, search, ordering, locking, GridFS, caching, scrolling, tags, sessions and jobs for MongoDB models.
@@ -88,12 +90,14 @@ I build and maintain open-source libraries other developers build on: Grape for 
 
 #### Testing, Linting and Releases
 
+- [duel-benchmark](https://github.com/dblock/duel-benchmark) - run existing benchmark-ips scripts as Duel benchmarks.
+- [rubocop-github-actions](https://github.com/dblock/rubocop-github-actions) - RuboCop cops for the policy and style of GitHub Actions workflows.
 - [frontrun-rb](https://github.com/dblock/frontrun-rb) - run the RSpec and Minitest tests most likely to fail first, based on the code you changed and the tests that failed last time.
 - [rubocop-spellcheck](https://github.com/dblock/rubocop-spellcheck), [rubocop-prose](https://github.com/dblock/rubocop-prose) and [rubocop-exception_messages](https://github.com/dblock/rubocop-exception_messages) - spellchecking, prose checks and consistent exception messages for RuboCop.
 - [ruby-gem-release](https://github.com/dblock/ruby-gem-release) - a reusable release workflow for gems.
 - [parallel_tests-ci](https://github.com/dblock/parallel_tests-ci) - parallel_tests timing history in GitHub Actions.
 - [jekyll-ruby-link-checker](https://github.com/dblock/jekyll-ruby-link-checker) - check internal, anchor and external links during a Jekyll build.
-- [Danger](https://github.com/danger/danger) (5,700 stars, 220 contributors) - stop saying "you forgot to …" in code review, with [danger-changelog](https://github.com/dblock/danger-changelog) (30 stars, 8 contributors), [danger-toc](https://github.com/dblock/danger-toc) and [danger-pr-comment](https://github.com/danger/danger-pr-comment).
+- [Danger](https://github.com/danger/danger) (5,704 stars, 220 contributors) - stop saying "you forgot to …" in code review, with [danger-changelog](https://github.com/dblock/danger-changelog) (30 stars, 8 contributors), [danger-toc](https://github.com/dblock/danger-toc) and [danger-pr-comment](https://github.com/danger/danger-pr-comment).
 - [rspec-rerun](https://github.com/dblock/rspec-rerun) (94 stars, 11 contributors) - re-run failed RSpec examples.
 - [guard-rack](https://github.com/dblock/guard-rack) (42 stars, 10 contributors) - restart Rack when files change.
 - [gem-licenses](https://github.com/dblock/gem-licenses) (67 stars, 8 contributors) - collect gem licenses.
@@ -107,16 +111,16 @@ I build and maintain open-source libraries other developers build on: Grape for 
 - [omniauth-artsy](https://github.com/artsy/omniauth-artsy) - an OmniAuth strategy for Artsy.
 - [dzt](https://github.com/dblock/dzt) (56 stars, 4 contributors) - slice deep-zoom images. _(last updated 2020)_
 - [heroku-forward](https://github.com/dblock/heroku-forward) (106 stars, 6 contributors) - beat Heroku's 60s boot timeout with a proxy. _(last updated 2015)_
-- [obcd](https://github.com/dblock/obcd) (43 stars, 3 contributors) - deal with obsessive compulsive issues of programmers in Objective-C. _(last updated 2014)_
+- [obcd](https://github.com/dblock/obcd) (42 stars, 3 contributors) - deal with obsessive compulsive issues of programmers in Objective-C. _(last updated 2014)_
 
 ### Java
 
 - [frontrun-java](https://github.com/dblock/frontrun-java) - run the JUnit and TestNG tests most likely to fail first, in your own Maven or Gradle test run.
-- [JNA](https://github.com/java-native-access/jna) (8,951 stars, 173 contributors) - call native libraries from Java without writing JNI.
-- [Waffle](https://github.com/Waffle/waffle) (509 stars, 56 contributors) - drop-in Windows single sign-on for Java web servers.
+- [JNA](https://github.com/java-native-access/jna) (8,952 stars, 174 contributors) - call native libraries from Java without writing JNI.
+- [Waffle](https://github.com/Waffle/waffle) (508 stars, 55 contributors) - drop-in Windows single sign-on for Java web servers.
 - [log4jna](https://github.com/dblock/log4jna) (28 stars, 10 contributors) - native appenders for log4j.
-- [AnsiColor for Jenkins](https://github.com/jenkinsci/ansicolor-plugin) (253 stars, 35 contributors) - ANSI colors in Jenkins console output.
-- [OSHI](https://github.com/oshi/oshi) (5,285 stars, 213 contributors) - native operating system and hardware information for Java.
+- [AnsiColor for Jenkins](https://github.com/jenkinsci/ansicolor-plugin) (253 stars, 36 contributors) - ANSI colors in Jenkins console output.
+- [OSHI](https://github.com/oshi/oshi) (5,289 stars, 224 contributors) - native operating system and hardware information for Java.
 - [aws-request-signing-apache-interceptor](https://github.com/acm19/aws-request-signing-apache-interceptor) (26 stars, 10 contributors) - sign Apache HTTP client requests with AWS SigV4.
 
 ### PHP
@@ -126,11 +130,15 @@ I build and maintain open-source libraries other developers build on: Grape for 
 ### Objective-C
 
 - [ios-snapshot-test-case-expecta](https://github.com/dblock/ios-snapshot-test-case-expecta) (92 stars, 14 contributors) - Expecta matchers for iOS snapshot tests.
-- [ARTiledImageView](https://github.com/dblock/ARTiledImageView) (233 stars, 5 contributors) - display, pan and deep zoom tiled images on iOS. _(last updated 2018)_
+- [ARTiledImageView](https://github.com/dblock/ARTiledImageView) (233 stars, 6 contributors) - display, pan and deep zoom tiled images on iOS.
 - [TSMiniWebBrowser](https://github.com/dblock/TSMiniWebBrowser) (54 stars, 5 contributors) - an in-app web browser control for iOS. _(last updated 2016)_
 - [NAMapKit](https://github.com/neilang/NAMapKit) (259 stars, 9 contributors) - custom maps in iOS apps. _(last updated 2016)_
 - [ocmock-expecta](https://github.com/dblock/ocmock-expecta) (33 stars, 5 contributors) - Expecta matchers for OCMock. _(last updated 2015)_
 - [ARASCIISwizzle](https://github.com/dblock/ARASCIISwizzle) (52 stars, 1 contributor) - swizzle your iOS project into ASCII art. _(last updated 2014)_
+
+### Swift
+
+- [swift-package-release](https://github.com/dblock/swift-package-release) - release Swift packages from a GitHub workflow.
 
 ### .NET
 
@@ -147,7 +155,7 @@ I build and maintain open-source libraries other developers build on: Grape for 
 
 ### Python
 
-- [opensearch-py](https://github.com/opensearch-project/opensearch-py) (476 stars, 230 contributors) - the OpenSearch client for Python.
+- [opensearch-py](https://github.com/opensearch-project/opensearch-py) (475 stars, 230 contributors) - the OpenSearch client for Python.
 - [artsy-download-script](https://github.com/dblock/artsy-download-script) - download full-size images from artsy.com.
 
 ## Written in the 1990s
